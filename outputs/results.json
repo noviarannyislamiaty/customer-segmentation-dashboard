@@ -1,0 +1,149 @@
+{
+  "brand": "Kestrelwood Pantry Co. (fictional)",
+  "snapshot": "2025-10-01",
+  "metrics": {
+    "n_customers": 4887,
+    "n_transactions_total": 61200,
+    "n_transactions_used": 52972,
+    "chosen_k": 6,
+    "elbow_k": 6,
+    "best_silhouette": 0.4009,
+    "churn_risk_auc_holdout": 0.9416,
+    "recency_only_auc_holdout": 0.9546,
+    "holdout_churn_rate": 0.4942,
+    "total_revenue": 3584109.8,
+    "ari_vs_hidden_persona": 0.6774
+  },
+  "k_selection": {
+    "k": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "silhouette": [
+      0.3986,
+      0.3636,
+      0.375,
+      0.4009,
+      0.3995,
+      0.3716
+    ],
+    "inertia": [
+      10865.8,
+      8859.0,
+      7076.3,
+      5556.1,
+      4980.3,
+      4411.4
+    ]
+  },
+  "cluster_labels": {
+    "0": "Potential Loyalists",
+    "1": "At Risk",
+    "2": "Hibernating",
+    "3": "Champions",
+    "4": "New Customers",
+    "5": "Lost"
+  },
+  "segments": {
+    "Champions": {
+      "customers": 1339,
+      "revenue": 2213134.26,
+      "revenue_90d": 405606.59,
+      "avg_recency_days": 16.5848,
+      "avg_orders": 21.5818,
+      "avg_order_value": 72.5876,
+      "avg_clv": 1776.4124,
+      "total_clv": 2378616.2654,
+      "avg_churn_risk": 0.1473,
+      "high_risk_share": 0.0254,
+      "customer_share": 0.274,
+      "revenue_share": 0.6175,
+      "revenue_90d_share": 0.7436,
+      "observed_holdout_churn": 0.0836
+    },
+    "Potential Loyalists": {
+      "customers": 821,
+      "revenue": 258973.3,
+      "revenue_90d": 57430.77,
+      "avg_recency_days": 34.8879,
+      "avg_orders": 8.4019,
+      "avg_order_value": 37.3084,
+      "avg_clv": 532.3651,
+      "total_clv": 437071.729,
+      "avg_churn_risk": 0.1647,
+      "high_risk_share": 0.0512,
+      "customer_share": 0.168,
+      "revenue_share": 0.0723,
+      "revenue_90d_share": 0.1053,
+      "observed_holdout_churn": 0.2521
+    },
+    "New Customers": {
+      "customers": 675,
+      "revenue": 88612.61,
+      "revenue_90d": 82106.06,
+      "avg_recency_days": 16.1689,
+      "avg_orders": 2.9111,
+      "avg_order_value": 45.0672,
+      "avg_clv": 901.6121,
+      "total_clv": 608588.1351,
+      "avg_churn_risk": 0.1473,
+      "high_risk_share": 0.0459,
+      "customer_share": 0.1381,
+      "revenue_share": 0.0247,
+      "revenue_90d_share": 0.1505,
+      "observed_holdout_churn": 0.0785
+    },
+    "At Risk": {
+      "customers": 683,
+      "revenue": 897340.94,
+      "revenue_90d": 241.94,
+      "avg_recency_days": 191.7116,
+      "avg_orders": 17.3089,
+      "avg_order_value": 75.1218,
+      "avg_clv": 16.3174,
+      "total_clv": 11144.7594,
+      "avg_churn_risk": 0.9963,
+      "high_risk_share": 1.0,
+      "customer_share": 0.1398,
+      "revenue_share": 0.2504,
+      "revenue_90d_share": 0.0004,
+      "observed_holdout_churn": 0.9956
+    },
+    "Hibernating": {
+      "customers": 847,
+      "revenue": 90754.79,
+      "revenue_90d": 44.18,
+      "avg_recency_days": 381.5254,
+      "avg_orders": 2.7686,
+      "avg_order_value": 37.7748,
+      "avg_clv": 4.7602,
+      "total_clv": 4031.8625,
+      "avg_churn_risk": 0.9764,
+      "high_risk_share": 0.9953,
+      "customer_share": 0.1733,
+      "revenue_share": 0.0253,
+      "revenue_90d_share": 0.0001,
+      "observed_holdout_churn": 0.9976
+    },
+    "Lost": {
+      "customers": 522,
+      "revenue": 35293.9,
+      "revenue_90d": 22.47,
+      "avg_recency_days": 406.4176,
+      "avg_orders": 2.0,
+      "avg_order_value": 32.1676,
+      "avg_clv": 4.0322,
+      "total_clv": 2104.802,
+      "avg_churn_risk": 0.9811,
+      "high_risk_share": 0.9943,
+      "customer_share": 0.1068,
+      "revenue_share": 0.0098,
+      "revenue_90d_share": 0.0,
+      "observed_holdout_churn": 0.9923
+    }
+  }
+}
